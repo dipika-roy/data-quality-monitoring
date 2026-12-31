@@ -2,6 +2,8 @@
 
 A beginner-friendly data engineering project that generates an imperfect orders dataset, validates it with Pandas, stores pipeline outputs in SQLite, and presents the results in an interactive Streamlit dashboard.
 
+![Data Quality Monitoring Dashboard](images/data-quality-dashboard.png)
+
 ## Features
 
 - Generates 2,500+ realistic order rows with reproducible quality defects: nulls, duplicate rows, malformed emails, negative prices, impossible dates, and incorrect numeric types.
